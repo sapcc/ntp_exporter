@@ -68,7 +68,7 @@ jobs:
           persist-credentials: true
       - name: Read version from CHANGELOG
         id: version
-        uses: release-flow/keep-a-changelog-action@74931dec7ecdbfc8e38ac9ae7e8dd84c08db2f32 # v3
+        uses: release-flow/keep-a-changelog-action@26bdceef66116579a12f19fdb749a3a83be431fb # v3
         with:
           command: query
           version: latest
