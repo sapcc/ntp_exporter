@@ -22,10 +22,10 @@ github.com/prometheus/common v0.74.0 h1:6iYW8MsYvmEnXFD9zLGgF0qmReaRhs3OMONu1c/n
 github.com/prometheus/common v0.74.0/go.mod h1:i/02C+FCst5B1etKgWesNrD49n+onplJCqUCtUKkOeA=
 github.com/prometheus/procfs v0.22.0 h1:6q9+/JL9IKAPbCmBrv9n5O5Ty3NKnciV5X7YGw0oics=
 github.com/prometheus/procfs v0.22.0/go.mod h1:CvmFr/GVhIjIvWJZW3tgkODBQMRIf0EyWMQLHCHab58=
-github.com/sapcc/go-api-declarations v1.25.1 h1:Lrbf8TZY/ARg0J9IrlrObqnXjrzSzmYKQd/L/a71Lsg=
-github.com/sapcc/go-api-declarations v1.25.1/go.mod h1:bJkK8wphzlmUmN5lxBv8BbfxUXMOkW+UiC10xBHXsFs=
-github.com/sapcc/go-bits v0.0.0-20261210170130-49c6c2318063 h1:smFmyaGmqyXc/lNUXWmMjnnkmYhGKc0SlG4v9QYk0Po=
-github.com/sapcc/go-bits v0.0.0-20261210170130-49c6c2318063/go.mod h1:XQe6xOsaN1jj6GXNG2LIMJUXQDBEHlIA+iiSS9HfCic=
+github.com/sapcc/go-api-declarations v1.26.0 h1:qjbaqGCaArityLhq6weVSuIMxSEHqgMq08bmGxhMcgU=
+github.com/sapcc/go-api-declarations v1.26.0/go.mod h1:xY0s3Un988pSX5Jh2QRaj7a0d8MQuuWQeNFVjtkJxeU=
+github.com/sapcc/go-bits v0.0.0-20261217094930-27aad442566d h1:r6l3vvcp0q6qYj7ldpqd6kSWfnN9fqWOpZ7o+BirDUk=
+github.com/sapcc/go-bits v0.0.0-20261217094930-27aad442566d/go.mod h1:26OuM9MJHB+JL9YlezOTn6XFDope4RQHv8ZV2Nh+2GM=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 go.uber.org/goleak v1.3.0 h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=
