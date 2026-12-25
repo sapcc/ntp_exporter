@@ -5,8 +5,8 @@ go 1.27
 require (
 	github.com/beevik/ntp v1.6.0
 	github.com/prometheus/client_golang v1.25.0
-	github.com/sapcc/go-api-declarations v1.25.1
-	github.com/sapcc/go-bits v0.0.0-20261210170130-49c6c2318063
+	github.com/sapcc/go-api-declarations v1.26.0
+	github.com/sapcc/go-bits v0.0.0-20261217094930-27aad442566d
 )
 
 require (
